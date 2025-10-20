@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #e7bca6e0; 
+}
+.container {
+    text-align: center;
+    background-color: #dbc640f3;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px #dbc640;
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid #635f6576; 
+
+}
+h1 {
+    color: #000000ee;
+}
+p {
+    color: rgba(0, 0, 0, 0.801);
+    font-size: 1.1em;
+}
+button {
+    background-color: #c36ec4ea;
+    color: #0d0d0d;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+button:hover {
+    background-color: #743476;
+    color: #fffcfcf4;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+ul li {
+    background-color: #ebdeca;
+    color: #090909;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    
+}
+
+/* Estilo para o campo de entrada */
+input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    max-width: 500px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #8B7D70;
+    border-radius: 5px;
+    font-size: 1em;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: border-color 0.3s ease;
+
+}
+
+input[type="text"]:focus {
+    border-color: #5c5052;
+    box-shadow: inset 0 2px 3px rgba(96, 4, 26, 0.3);
+}
+
+button.Remover{
+    background-color: rgb(137, 135, 135);
+    color: rgb(255, 255, 255);
+    padding: 5px 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.6em;
+    margin-left: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button.Remover:hover {
+    background-color: #696163;
+
+}
+
+button.Editar {
+    background-color: rgb(137, 135, 135);
+    color: #F4F0EA;
+    padding: 5px 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.6em;
+    margin-left: auto;
+    transition: background-color 0.3s ease;
+}
+button.Editar:hover {
+    background-color:  #696163;
+}
+
+.botao_lista {
+    background-color:#c36ec4ea;
+}
+
+.botao_lista:hover {
+    background-color:#743476;
+    color: #fffcfcf4;
+}
